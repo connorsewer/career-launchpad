@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/types.ts","./src/components/activitytimeline.tsx","./src/components/commandcenter.tsx","./src/components/filterbar.tsx","./src/components/kanbanboard.tsx","./src/components/rolecard.tsx","./src/components/roledetaildrawer.tsx","./src/lib/api.ts","./vite-env.d.ts"],"version":"5.9.3"}

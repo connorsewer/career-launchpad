@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root,
+[data-theme='dark'] {
+  --console-bg: #0a0a0f;
+  --console-text: #e4e4e7;
+  --console-text-muted: #a1a1aa;
+  --console-text-dim: #52525b;
+  --console-accent: #38bdf8;
+  --console-card: #18181b;
+  --console-card-hover: #1f1f23;
+  --console-border: #27272a;
+  --console-border-light: #3f3f46;
+}
+
+[data-theme='light'] {
+  --console-bg: #fafafa;
+  --console-text: #18181b;
+  --console-text-muted: #52525b;
+  --console-text-dim: #a1a1aa;
+  --console-accent: #0284c7;
+  --console-card: #ffffff;
+  --console-card-hover: #f4f4f5;
+  --console-border: #e4e4e7;
+  --console-border-light: #d4d4d8;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  background: var(--console-bg);
+  color: var(--console-text);
+}
+
+select, input, textarea {
+  background: var(--console-bg);
+  color: var(--console-text);
+}
